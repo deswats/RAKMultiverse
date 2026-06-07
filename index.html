@@ -1,0 +1,1039 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Multiverse Singularity | Aliens, Gods, Gaia & True Sightings</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700;900&family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #030008;
+            color: #f3f4f6;
+            overflow-x: hidden;
+        }
+        h1, h2, h3, h4, .font-mythic {
+            font-family: 'Cinzel', serif;
+        }
+        .text-glow-amber {
+            text-shadow: 0 0 15px rgba(245, 158, 11, 0.6);
+        }
+        .text-glow-emerald {
+            text-shadow: 0 0 15px rgba(16, 185, 129, 0.6);
+        }
+        .text-glow-purple {
+            text-shadow: 0 0 15px rgba(139, 92, 246, 0.6);
+        }
+        .glass-panel {
+            background: rgba(13, 8, 24, 0.7);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+        }
+        .neon-border-amber {
+            box-shadow: 0 0 15px rgba(245, 158, 11, 0.15);
+            border: 1px solid rgba(245, 158, 11, 0.3);
+        }
+        .neon-border-purple {
+            box-shadow: 0 0 15px rgba(139, 92, 246, 0.15);
+            border: 1px solid rgba(139, 92, 246, 0.3);
+        }
+        .neon-border-emerald {
+            box-shadow: 0 0 15px rgba(16, 185, 129, 0.15);
+            border: 1px solid rgba(16, 185, 129, 0.3);
+        }
+        /* Custom scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #030008;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #251b3d;
+            border-radius: 10px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #443266;
+        }
+        @keyframes float {
+            0%, 100% { transform: translateY(0px) rotate(0deg); }
+            50% { transform: translateY(-10px) rotate(1deg); }
+        }
+        .animate-float {
+            animation: float 6s ease-in-out infinite;
+        }
+    </style>
+</head>
+<body class="selection:bg-purple-600 selection:text-white">
+
+    <!-- Background Swirling Multiverse Vortex Canvas -->
+    <canvas id="cosmicCanvas" class="fixed top-0 left-0 w-full h-full -z-10 pointer-events-none"></canvas>
+
+    <!-- Floating Owner Side-Panel (Fixed at the side of the website for desktop viewports) -->
+    <div id="desktopOwnerPanel" class="fixed top-28 right-6 z-40 hidden xl:flex flex-col w-72 glass-panel p-5 rounded-2xl border border-purple-500/40 neon-border-purple animate-float">
+        <!-- Panel Header -->
+        <div class="flex items-center justify-between mb-3 pb-2 border-b border-purple-950/40">
+            <div class="flex items-center space-x-2">
+                <span class="w-2.5 h-2.5 rounded-full bg-emerald-500 animate-pulse"></span>
+                <span class="text-[10px] font-mono text-emerald-400 font-semibold uppercase tracking-wider">Archivist Core</span>
+            </div>
+            <button onclick="toggleSidePanel()" class="text-gray-400 hover:text-white transition" title="Minimize / Expand">
+                <i id="sidePanelToggleIcon" class="fa-solid fa-compress text-xs"></i>
+            </button>
+        </div>
+
+        <!-- Panel Body -->
+        <div id="sidePanelContent" class="transition-all duration-300">
+            <div class="relative w-full aspect-square rounded-xl bg-gradient-to-br from-purple-950 via-gray-900 to-amber-950/40 border border-purple-500/25 flex flex-col items-center justify-center mb-4 shadow-inner">
+                <span class="text-5xl font-black text-transparent bg-clip-text bg-gradient-to-r from-amber-400 to-pink-500 font-mythic">RK</span>
+                <span class="text-[9px] uppercase tracking-widest text-purple-400 mt-3 font-mono">Randy A Kouju</span>
+            </div>
+
+            <div class="text-left">
+                <h3 class="text-sm font-bold text-white font-mythic text-glow-amber tracking-wide mb-1">
+                    Welcome truth seekers
+                </h3>
+                <span class="text-[10px] font-semibold text-purple-400 tracking-wider uppercase block mb-2 font-sans">
+                    — Randy A Kouju, Founder
+                </span>
+                <p class="text-[11px] text-gray-300 leading-relaxed mb-3">
+                    I established this cosmic channel to chart the unexplainable. Stand steadfast in your pursuit of ancient light.
+                </p>
+                <a href="#subscribe" class="block w-full text-center bg-gradient-to-r from-purple-700 to-amber-600 hover:from-purple-600 hover:to-amber-500 text-white text-[10px] font-bold py-2 rounded-lg transition uppercase tracking-wider">
+                    Join Channel
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Floating Mobile Owner Badge (Pinned on bottom-left for smaller screens) -->
+    <div class="fixed bottom-6 left-6 z-40 xl:hidden">
+        <button onclick="toggleMobileOwnerCard()" class="flex items-center space-x-2 bg-purple-950/95 hover:bg-purple-900 border border-purple-500/40 p-2.5 rounded-full shadow-2xl backdrop-blur-md transition transform hover:scale-105">
+            <div class="w-10 h-10 rounded-full bg-gradient-to-br from-purple-700 to-amber-600 flex items-center justify-center border border-amber-400 shrink-0">
+                <span class="text-xs font-bold text-white font-mythic">RK</span>
+            </div>
+            <span class="text-[10px] font-bold text-white pr-3 font-mythic tracking-widest uppercase">Randy A Kouju</span>
+        </button>
+    </div>
+
+    <!-- Mobile Owner Welcome Modal -->
+    <div id="mobileOwnerCard" class="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/80 backdrop-blur-xs hidden transition-opacity duration-300">
+        <div class="glass-panel p-6 rounded-3xl border border-purple-500/40 neon-border-purple w-full max-w-sm relative">
+            <button onclick="toggleMobileOwnerCard()" class="absolute top-4 right-4 text-gray-400 hover:text-white text-lg">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+            <div class="relative w-32 h-32 mx-auto rounded-2xl bg-gradient-to-br from-purple-950 via-gray-900 to-amber-950 border border-purple-500/25 flex flex-col items-center justify-center mb-4 shadow-lg">
+                <span class="text-4xl font-black text-transparent bg-clip-text bg-gradient-to-r from-amber-400 to-pink-500 font-mythic">RK</span>
+                <span class="text-[9px] uppercase tracking-widest text-purple-400 mt-2 font-mono">Randy A Kouju</span>
+            </div>
+            <div class="text-center">
+                <h3 class="text-xl font-bold text-white font-mythic text-glow-amber tracking-wide mb-1">
+                    Welcome truth seekers
+                </h3>
+                <span class="text-xs font-semibold text-purple-400 tracking-wider uppercase block mb-3">
+                    — Randy A Kouju, Founder
+                </span>
+                <p class="text-xs text-gray-300 leading-relaxed mb-5">
+                    Welcome to Multiverse Singularity. Explore documented cosmic anomalies, ancient mythologies, and the deep frequencies of Mother Gaia.
+                </p>
+                <button onclick="toggleMobileOwnerCard()" class="w-full bg-gradient-to-r from-purple-700 to-amber-600 text-white text-xs font-bold py-3 rounded-xl uppercase tracking-wider">
+                    Enter Portal
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header Navigation -->
+    <header class="glass-panel sticky top-0 w-full z-50 border-b border-purple-900/20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex justify-between items-center">
+            <div class="flex items-center space-x-3 group cursor-pointer" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">
+                <div class="relative flex items-center justify-center w-10 h-10 rounded-full bg-gradient-to-tr from-purple-600 via-pink-600 to-amber-500 shadow-lg shadow-purple-500/20">
+                    <i class="fa-solid fa-yin-yang text-white text-lg animate-spin" style="animation-duration: 20s"></i>
+                </div>
+                <div>
+                    <span class="text-xl font-bold tracking-widest text-transparent bg-clip-text bg-gradient-to-r from-amber-200 via-purple-300 to-emerald-300 font-mythic">
+                        MULTIVERSE SINGULARITY
+                    </span>
+                    <span class="block text-[10px] text-purple-400 tracking-wider uppercase font-sans">The True Chronicles</span>
+                </div>
+            </div>
+            
+            <nav class="hidden md:flex items-center space-x-8 text-sm uppercase tracking-widest">
+                <a href="#about" class="text-gray-300 hover:text-amber-300 transition duration-300 font-mythic">The Awakening</a>
+                <a href="#codex" class="text-gray-300 hover:text-purple-400 transition duration-300 font-mythic">Ancient Codex</a>
+                <a href="#videos" class="text-gray-300 hover:text-emerald-400 transition duration-300 font-mythic">Transmissions</a>
+                <a href="#chronicles" class="text-gray-300 hover:text-pink-400 transition duration-300 font-mythic">Sightings</a>
+            </nav>
+
+            <div class="flex items-center space-x-3">
+                <a href="#subscribe" class="bg-gradient-to-r from-purple-700 to-amber-600 hover:from-purple-600 hover:to-amber-500 text-white text-xs font-semibold px-4 py-2 rounded-full shadow-lg transition duration-300 font-mythic tracking-wider">
+                    <i class="fa-solid fa-infinity mr-1.5 animate-pulse"></i> Join Channel
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Portal Section -->
+    <section class="relative min-h-[90vh] flex items-center justify-center pt-20 pb-16 overflow-hidden">
+        <div class="absolute inset-0 bg-gradient-to-b from-transparent via-[#030008]/40 to-[#030008] z-0"></div>
+        
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 z-10">
+            <div class="grid lg:grid-cols-12 gap-12 items-center">
+                
+                <!-- Main Content (Left Column) -->
+                <div class="lg:col-span-7 text-center lg:text-left flex flex-col items-center lg:items-start">
+                    <div class="inline-flex items-center space-x-2 bg-purple-950/40 border border-purple-500/30 px-4 py-1.5 rounded-full mb-6 animate-pulse">
+                        <span class="w-2 h-2 bg-amber-400 rounded-full"></span>
+                        <span class="text-xs font-bold text-amber-300 uppercase tracking-widest font-sans">Decoding True Paranormal Mysteries</span>
+                    </div>
+
+                    <h1 class="text-4xl sm:text-6xl lg:text-7xl font-black mb-6 leading-none tracking-tight text-white drop-shadow-2xl">
+                        The Truth Lies <br class="hidden lg:block">Beyond the <br>
+                        <span class="text-transparent bg-clip-text bg-gradient-to-r from-amber-400 via-pink-500 to-emerald-400 text-glow-amber">
+                            Singularity
+                        </span>
+                    </h1>
+
+                    <p class="text-base sm:text-xl text-gray-300 max-w-3xl mb-10 leading-relaxed">
+                        Welcome to <span class="font-bold text-purple-300">Multiverse Singularity</span>. We venture deep into documented cosmic anomalies, ancient extraterrestrial visitations, primordial gods, and the earth intelligence of Mother Gaia. Experience true sighting recordings, mythical testimonies, and hidden history.
+                    </p>
+
+                    <div class="flex flex-col sm:flex-row justify-center lg:justify-start items-center gap-4 w-full sm:w-auto px-4 lg:px-0">
+                        <a href="#videos" class="w-full sm:w-auto flex items-center justify-center gap-2 bg-red-600 hover:bg-red-500 text-white font-bold py-4 px-8 rounded-xl shadow-lg shadow-red-600/20 transition-all duration-300 transform hover:-translate-y-1">
+                            <i class="fa-brands fa-youtube text-xl"></i>
+                            <span>Watch Youtube Videos</span>
+                        </a>
+                        <a href="#codex" class="w-full sm:w-auto flex items-center justify-center gap-2 bg-gray-900/90 border border-purple-500/30 hover:bg-purple-950/20 text-purple-300 font-bold py-4 px-8 rounded-xl transition-all duration-300 transform hover:-translate-y-1 backdrop-blur-md">
+                            <i class="fa-solid fa-book-bible"></i>
+                            <span>Explore Ancient Codex</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Owner Card / Welcome Panel (Right Column) -->
+                <div class="lg:col-span-5 w-full max-w-md mx-auto">
+                    <div class="glass-panel p-6 rounded-3xl border border-purple-500/30 neon-border-purple relative overflow-hidden group hover:border-amber-500/30 transition-all duration-500">
+                        <!-- Top status indicator -->
+                        <div class="absolute top-4 right-4 flex items-center space-x-2 bg-black/60 px-3 py-1 rounded-full border border-purple-500/20 z-10">
+                            <span class="w-2.5 h-2.5 rounded-full bg-emerald-500 animate-pulse"></span>
+                            <span class="text-[10px] font-mono text-emerald-400 font-semibold tracking-wider uppercase">Archivist Online</span>
+                        </div>
+                        
+                        <!-- Owner Monogram Panel (Replaces Image) -->
+                        <div class="relative w-full aspect-square rounded-2xl bg-gradient-to-br from-purple-950 via-gray-900 to-amber-950/40 border border-purple-950 shadow-inner flex flex-col items-center justify-center mb-6 overflow-hidden">
+                            <div class="absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(139,92,246,0.12)_0%,transparent_70%)]"></div>
+                            <span class="text-6xl font-black text-transparent bg-clip-text bg-gradient-to-r from-amber-400 via-pink-500 to-emerald-400 font-mythic tracking-widest">RK</span>
+                            <span class="text-xs tracking-widest text-gray-400 uppercase mt-4 font-mono">Curator Protocol Activated</span>
+                        </div>
+
+                        <!-- Welcome Text -->
+                        <div class="text-center lg:text-left">
+                            <h2 class="text-xl sm:text-2xl font-black text-white font-mythic text-glow-amber mb-2 tracking-wide">
+                                Welcome truth seekers
+                            </h2>
+                            <span class="text-xs font-semibold text-purple-400 tracking-widest uppercase block mb-3 font-sans">
+                                — Randy A Kouju, Curator
+                            </span>
+                            <p class="text-xs sm:text-sm text-gray-300 leading-relaxed">
+                                I established this space as an open portal. Together, we decode forbidden cosmic encounters, primordial mythologies, and the vibrational pulses of Mother Gaia. Stand steadfast in your pursuit of ancient light.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Interactive quick stats widgets -->
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4 w-full max-w-5xl mx-auto mt-16 text-center">
+                <div class="glass-panel p-4 rounded-xl border border-purple-900/20 hover:border-purple-500/30 transition">
+                    <div class="text-2xl font-bold text-amber-400 font-mythic">350+</div>
+                    <div class="text-xs text-gray-400 tracking-wider">True Sightings Logged</div>
+                </div>
+                <div class="glass-panel p-4 rounded-xl border border-purple-900/20 hover:border-purple-500/30 transition">
+                    <div class="text-2xl font-bold text-emerald-400 font-mythic">Gaia</div>
+                    <div class="text-xs text-gray-400 tracking-wider">Earth-Energy Nodes</div>
+                </div>
+                <div class="glass-panel p-4 rounded-xl border border-purple-900/20 hover:border-purple-500/30 transition">
+                    <div class="text-2xl font-bold text-pink-400 font-mythic">5D+</div>
+                    <div class="text-xs text-gray-400 tracking-wider">Dimensional Gateways</div>
+                </div>
+                <div class="glass-panel p-4 rounded-xl border border-purple-900/20 hover:border-purple-500/30 transition">
+                    <div class="text-2xl font-bold text-blue-400 font-mythic">Gods</div>
+                    <div class="text-xs text-gray-400 tracking-wider">Pantheon Declassified</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- The Interactive Ancient Codex -->
+    <section id="codex" class="py-24 bg-gradient-to-b from-[#030008] to-[#0a0518] relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl sm:text-5xl font-extrabold text-white mb-4 text-glow-purple font-mythic">The Ancient Codex</h2>
+                <p class="text-gray-400 text-sm sm:text-base max-w-2xl mx-auto">
+                    Decrypt archives from lost civilizations, divine interference, and extraterrestrial intervention on Earth.
+                </p>
+                
+                <!-- Category Selectors to change Canvas energy dynamically! -->
+                <div class="flex flex-wrap justify-center gap-3 mt-8">
+                    <button onclick="setCodexCategory('all')" id="tab-all" class="codex-tab active bg-purple-900/50 text-white border border-purple-500/50 px-5 py-2.5 rounded-full text-xs font-semibold uppercase tracking-widest transition duration-300 shadow-md">
+                        ✨ Show All Archives
+                    </button>
+                    <button onclick="setCodexCategory('aliens')" id="tab-aliens" class="codex-tab bg-gray-900/80 text-gray-400 border border-gray-800 px-5 py-2.5 rounded-full text-xs font-semibold uppercase tracking-widest transition duration-300 hover:text-white">
+                        👽 Cosmic & Aliens
+                    </button>
+                    <button onclick="setCodexCategory('gods')" id="tab-gods" class="codex-tab bg-gray-900/80 text-gray-400 border border-gray-800 px-5 py-2.5 rounded-full text-xs font-semibold uppercase tracking-widest transition duration-300 hover:text-white">
+                        ⚡ Primordial Gods & Demigods
+                    </button>
+                    <button onclick="setCodexCategory('mythic')" id="tab-mythic" class="codex-tab bg-gray-900/80 text-gray-400 border border-gray-800 px-5 py-2.5 rounded-full text-xs font-semibold uppercase tracking-widest transition duration-300 hover:text-white">
+                        🐉 Ancient Myths & Lore
+                    </button>
+                    <button onclick="setCodexCategory('gaia')" id="tab-gaia" class="codex-tab bg-gray-900/80 text-gray-400 border border-gray-800 px-5 py-2.5 rounded-full text-xs font-semibold uppercase tracking-widest transition duration-300 hover:text-white">
+                        🌱 Mother Gaia & Ley lines
+                    </button>
+                </div>
+            </div>
+
+            <!-- Interactive Codex Cards Grid -->
+            <div id="codexGrid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Cards get dynamically loaded & filtered via JS below -->
+            </div>
+        </div>
+    </section>
+
+    <!-- YouTube Video Transmission Terminal -->
+    <section id="videos" class="py-24 bg-gradient-to-t from-[#030008] to-[#0a0518] relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl sm:text-5xl font-extrabold text-white mb-4 text-glow-amber font-mythic">Universal Video Transmissions</h2>
+                <p class="text-gray-400 text-sm sm:text-base max-w-2xl mx-auto">
+                    Dive into detailed video deep-dives of otherworldly architectures, modern sightings, and the lost histories of Earth.
+                </p>
+            </div>
+
+            <div class="grid lg:grid-cols-3 gap-8 items-stretch">
+                <!-- Video Interactive Simulated Terminal Player -->
+                <div class="lg:col-span-2 glass-panel rounded-2xl border border-red-500/20 p-4 sm:p-6 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-4 pb-4 border-b border-purple-950/40">
+                            <div class="flex items-center space-x-2">
+                                <span class="w-3 h-3 bg-red-600 rounded-full animate-ping"></span>
+                                <span class="text-xs font-bold text-red-500 tracking-widest uppercase">Live Sighting Transmission Terminal</span>
+                            </div>
+                            <span class="text-xs text-gray-400 font-mono">CODEC: YT-404-LIVE</span>
+                        </div>
+                        
+                        <!-- Simulated Video Screen -->
+                        <div class="relative aspect-video rounded-xl overflow-hidden bg-black group border border-purple-500/20">
+                            <div id="videoScreenBack" class="absolute inset-0 bg-cover bg-center transition-all duration-500" style="background-image: url('https://placehold.co/1280x720/151025/ffd700?text=UFO+SIGHTING+DECLASSIFIED');"></div>
+                            
+                            <!-- Static overlay effect representing cosmic signal interference -->
+                            <div class="absolute inset-0 bg-[radial-gradient(circle_at_center,transparent_40%,rgba(0,0,0,0.8)_100%)]"></div>
+                            
+                            <!-- Play state details -->
+                            <div id="videoPlayOverlay" class="absolute inset-0 flex flex-col items-center justify-center bg-black/60 backdrop-blur-xs transition-opacity duration-300 group-hover:bg-black/50">
+                                <button onclick="toggleSimulatedPlayback()" class="w-20 h-20 bg-red-600 hover:bg-red-500 text-white rounded-full flex items-center justify-center shadow-2xl transition duration-300 transform hover:scale-110">
+                                    <i id="playIcon" class="fa-solid fa-play text-3xl ml-1"></i>
+                                </button>
+                                <span class="text-xs tracking-wider uppercase font-semibold text-gray-300 mt-4">Simulate Transmission Feed</span>
+                            </div>
+                            
+                            <!-- Audio Signal waves visual feedback -->
+                            <div class="absolute bottom-4 left-4 right-4 flex items-end justify-between pointer-events-none z-10">
+                                <div class="flex items-end gap-1 h-8">
+                                    <span class="w-1 bg-red-500 rounded-xs animate-pulse h-4" style="animation-duration: 0.6s"></span>
+                                    <span class="w-1 bg-red-500 rounded-xs animate-pulse h-7" style="animation-duration: 0.8s"></span>
+                                    <span class="w-1 bg-red-500 rounded-xs animate-pulse h-3" style="animation-duration: 1s"></span>
+                                    <span class="w-1 bg-red-500 rounded-xs animate-pulse h-6" style="animation-duration: 0.7s"></span>
+                                    <span class="w-1 bg-red-500 rounded-xs animate-pulse h-5" style="animation-duration: 0.5s"></span>
+                                </div>
+                                <span class="text-xs font-mono text-amber-400 bg-black/70 px-2 py-0.5 rounded-sm" id="videoDurationTimer">00:00 / 14:32</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Meta descriptions below player -->
+                    <div class="mt-6">
+                        <h3 id="playerTitle" class="text-2xl font-bold text-white mb-2 font-mythic">The Anunnaki Declassification: True Alien Origins</h3>
+                        <p id="playerDesc" class="text-sm text-gray-300 leading-relaxed">
+                            Analyzing Sumerian clay tablets, modern satellite desert thermal images, and mysterious anomalies discovered in Antarctica. Who were the creator gods?
+                        </p>
+                        
+                        <div class="flex flex-wrap items-center gap-4 mt-6 pt-6 border-t border-purple-950/40 justify-between">
+                            <div class="flex gap-2">
+                                <span class="text-xs bg-purple-950 text-purple-300 px-3 py-1.5 rounded-full font-semibold uppercase">Extraterrestrial</span>
+                                <span class="text-xs bg-amber-950 text-amber-300 px-3 py-1.5 rounded-full font-semibold uppercase">Ancient Tablets</span>
+                            </div>
+                            <a href="https://www.youtube.com" target="_blank" class="flex items-center gap-2 bg-red-600 hover:bg-red-500 text-white font-bold py-2.5 px-6 rounded-xl transition duration-300">
+                                <i class="fa-brands fa-youtube"></i> View Video on Channel
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Playlist Navigation Column -->
+                <div class="glass-panel rounded-2xl border border-purple-900/20 p-6 flex flex-col justify-between">
+                    <div>
+                        <h4 class="text-lg font-bold text-white mb-4 border-b border-purple-950/40 pb-3 font-mythic">Transmission Archive</h4>
+                        <div class="space-y-4 max-h-[420px] overflow-y-auto pr-1" id="playlistContainer">
+                            <!-- Populated with Playlist items -->
+                        </div>
+                    </div>
+
+                    <!-- CTA card inside menu -->
+                    <div class="bg-gradient-to-tr from-amber-950/40 to-purple-950/40 p-4 rounded-xl border border-amber-500/20 mt-6">
+                        <h5 class="text-xs font-bold text-amber-400 uppercase tracking-widest mb-1 font-mythic">Join our Multiverse Circle</h5>
+                        <p class="text-xs text-gray-300 leading-relaxed mb-3">Get access to raw declassified visual feeds and weekly deep dive videos.</p>
+                        <a href="https://www.youtube.com" target="_blank" class="block w-full text-center bg-white hover:bg-gray-100 text-gray-950 text-xs font-bold py-2 rounded-lg transition">
+                            <i class="fa-brands fa-youtube mr-1 text-red-600"></i> YouTube Channel Link
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- The Sightings Chronicles & Global Community Feed -->
+    <section id="chronicles" class="py-24 bg-gradient-to-b from-[#030008] via-[#05030b] to-[#030008] relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl sm:text-5xl font-extrabold text-white mb-4 text-glow-emerald font-mythic">The Sightings Chronicles</h2>
+                <p class="text-gray-400 text-sm sm:text-base max-w-2xl mx-auto">
+                    A decentralized public ledger of paranormal, extraterrestrial, and mystical experiences around the globe.
+                </p>
+            </div>
+
+            <div class="grid lg:grid-cols-5 gap-10">
+                <!-- Sighting submission form -->
+                <div class="lg:col-span-2 glass-panel p-6 sm:p-8 rounded-3xl border border-purple-900/20 h-fit">
+                    <h3 class="text-2xl font-bold text-white mb-2 font-mythic">Report Sighting/Encounter</h3>
+                    <p class="text-xs text-gray-400 mb-6 leading-relaxed">
+                        Are you a witness? Share your experiences, mythological stories, demigod anomalies, or encounters with Gaia's natural forces. Your transmission helps paint the larger cosmic landscape.
+                    </p>
+
+                    <form id="submissionForm" onsubmit="handleFormSubmit(event)" class="space-y-4">
+                        <div>
+                            <label class="text-xs font-semibold text-gray-400 block mb-2 uppercase tracking-wider">Witness Identifier (Name/Alias)</label>
+                            <input type="text" id="witnessName" required placeholder="Archivist_77" 
+                                class="w-full bg-gray-950 border border-purple-950 rounded-xl p-3 text-white text-sm focus:outline-none focus:border-purple-500 transition">
+                        </div>
+
+                        <div class="grid grid-cols-2 gap-4">
+                            <div>
+                                <label class="text-xs font-semibold text-gray-400 block mb-2 uppercase tracking-wider">Category</label>
+                                <select id="sightingCategory" class="w-full bg-gray-950 border border-purple-950 rounded-xl p-3 text-white text-sm focus:outline-none focus:border-purple-500 cursor-pointer">
+                                    <option value="Alien / UFO">Alien / UFO</option>
+                                    <option value="Primordial God">Primordial God</option>
+                                    <option value="Mother Gaia Encounter">Mother Gaia Energy</option>
+                                    <option value="Mythological Being">Mythological Being</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label class="text-xs font-semibold text-gray-400 block mb-2 uppercase tracking-wider">Location Witnessed</label>
+                                <input type="text" id="sightingLocation" required placeholder="Mount Shasta, CA" 
+                                    class="w-full bg-gray-950 border border-purple-950 rounded-xl p-3 text-white text-sm focus:outline-none focus:border-purple-500 transition">
+                            </div>
+                        </div>
+
+                        <div>
+                            <label class="text-xs font-semibold text-gray-400 block mb-2 uppercase tracking-wider">Encounter Narrative</label>
+                            <textarea id="sightingNarrative" required rows="5" placeholder="Describe the lights, energy manifestations, celestial patterns, or whispers..."
+                                class="w-full bg-gray-950 border border-purple-950 rounded-xl p-3 text-white text-sm focus:outline-none focus:border-purple-500 transition resize-none"></textarea>
+                        </div>
+
+                        <button type="submit" class="w-full bg-gradient-to-r from-emerald-500 to-teal-600 hover:from-emerald-400 hover:to-teal-500 text-gray-950 font-bold py-3.5 rounded-xl transition duration-300 shadow-xl shadow-emerald-500/10">
+                            Broadcast Encounter & Seek Answers
+                        </button>
+                    </form>
+                </div>
+
+                <!-- Scrollable Witness Feed -->
+                <div class="lg:col-span-3 space-y-6">
+                    <div class="flex items-center justify-between pb-4 border-b border-purple-950/40">
+                        <span class="text-xs font-bold text-gray-400 uppercase tracking-widest">Active Dimensional Broadcast System</span>
+                        <div class="flex items-center space-x-1.5 text-xs text-emerald-400">
+                            <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
+                            <span>Secure & Active</span>
+                        </div>
+                    </div>
+
+                    <!-- Dynamically managed Feed container -->
+                    <div id="sightingsFeed" class="space-y-6 max-h-[580px] overflow-y-auto pr-2">
+                        <!-- Populated by JS -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Ascension Hub & Channel Join Section -->
+    <section id="subscribe" class="py-24 text-center bg-gradient-to-t from-black to-[#030008] relative overflow-hidden">
+        <div class="absolute inset-x-0 bottom-0 top-1/2 bg-[radial-gradient(ellipse_at_bottom,rgba(139,92,246,0.15),transparent_60%)] pointer-events-none"></div>
+        
+        <div class="relative max-w-4xl mx-auto px-4 z-10">
+            <div class="w-20 h-20 mx-auto rounded-full bg-gradient-to-tr from-amber-500 to-purple-600 flex items-center justify-center text-3xl text-white shadow-2xl shadow-purple-500/40 mb-8 animate-float">
+                <i class="fa-solid fa-seedling"></i>
+            </div>
+
+            <h3 class="text-3xl sm:text-5xl font-extrabold text-white mb-6 font-mythic">Enter the Mother Gaia Awakening</h3>
+            <p class="text-lg text-gray-300 max-w-2xl mx-auto mb-10 leading-relaxed">
+                Connect deeply with Mother Gaia's ley lines and prepare for the planetary frequency shift. Subscribe to receive cosmic intelligence updates directly.
+            </p>
+
+            <div class="max-w-md mx-auto mb-12">
+                <div class="flex p-1.5 bg-gray-950 border border-purple-900/40 rounded-2xl shadow-inner shadow-black focus-within:border-purple-500 transition duration-300">
+                    <input type="email" id="emailInput" placeholder="archivist@multiverse.com" 
+                        class="flex-grow bg-transparent text-white px-4 py-3 text-sm focus:outline-none w-full">
+                    <button onclick="handleJoinSingularity()" class="bg-gradient-to-r from-purple-600 to-amber-500 hover:from-purple-500 hover:to-amber-400 text-white font-bold px-6 py-3 rounded-xl transition duration-300 text-xs uppercase tracking-wider whitespace-nowrap">
+                        Initiate Awakening
+                    </button>
+                </div>
+            </div>
+
+            <!-- Social Channel Badging Icons -->
+            <div class="flex justify-center space-x-6">
+                <a href="https://www.youtube.com" target="_blank" class="w-12 h-12 rounded-xl bg-gray-900 border border-purple-950 flex items-center justify-center text-red-500 hover:text-red-400 hover:border-red-500/40 transition duration-300 text-lg">
+                    <i class="fa-brands fa-youtube"></i>
+                </a>
+                <a href="https://www.discord.com" target="_blank" class="w-12 h-12 rounded-xl bg-gray-900 border border-purple-950 flex items-center justify-center text-blue-400 hover:text-blue-300 hover:border-blue-500/40 transition duration-300 text-lg">
+                    <i class="fa-brands fa-discord"></i>
+                </a>
+                <a href="https://t.me" target="_blank" class="w-12 h-12 rounded-xl bg-gray-900 border border-purple-950 flex items-center justify-center text-cyan-400 hover:text-cyan-300 hover:border-cyan-500/40 transition duration-300 text-lg">
+                    <i class="fa-brands fa-telegram"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Notification Popup Modal Component -->
+    <div id="notificationModal" class="fixed bottom-6 right-6 z-50 transform translate-y-20 opacity-0 transition-all duration-300 max-w-sm w-full">
+        <div class="glass-panel p-4 rounded-xl border border-emerald-500/30 flex items-center gap-3 shadow-2xl">
+            <div class="w-10 h-10 rounded-full bg-emerald-500/15 text-emerald-400 flex items-center justify-center text-lg shrink-0">
+                <i class="fa-solid fa-satellite-dish animate-pulse"></i>
+            </div>
+            <div>
+                <h5 class="text-sm font-bold text-white font-mythic" id="notifTitle">Transmission Confirmed</h5>
+                <p class="text-xs text-gray-300 mt-0.5 leading-snug" id="notifDesc">Sighting logged onto the Multiverse Singularity ledger.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-[#030008] border-t border-purple-950/40 text-gray-500 text-xs">
+        <div class="max-w-7xl mx-auto py-12 px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row justify-between items-center space-y-6 md:space-y-0">
+            <p class="text-center md:text-left">
+                &copy; 2026 Multiverse Singularity. Archiving anomalous cosmic frequencies.
+            </p>
+            <div class="flex space-x-6 text-purple-400/80">
+                <a href="#codex" class="hover:text-amber-400 transition">Codex</a>
+                <a href="#videos" class="hover:text-emerald-400 transition">Transmissions</a>
+                <a href="#chronicles" class="hover:text-pink-400 transition">Sightings Log</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // --- DATA STORES & ENERGETIC ARCHIVES ---
+        const codexData = [
+            {
+                id: 1,
+                category: 'aliens',
+                title: "The Sirius Mystery Declassified",
+                symbol: "🪐",
+                glow: 'text-glow-purple',
+                border: 'neon-border-purple',
+                tag: 'Cosmic Sightings',
+                desc: "An investigation into the Dogon tribe of West Africa, who detailed precise orbital configurations of the star Sirius B centuries before high-resolution astronomical telescopes were constructed."
+            },
+            {
+                id: 2,
+                category: 'gods',
+                title: "Thoth & The Emerald Tablets",
+                symbol: "𓋹",
+                glow: 'text-glow-amber',
+                border: 'neon-border-amber',
+                tag: 'Primordial Gods',
+                desc: "Deciphering Thoth's hidden geometric laws of alchemy and astral travel. Mythic records claim these indestructible green plates contain the underlying secrets of dimensional shifts."
+            },
+            {
+                id: 3,
+                category: 'gaia',
+                title: "The Heartbeat of Mother Gaia",
+                symbol: "🌍",
+                glow: 'text-glow-emerald',
+                border: 'neon-border-emerald',
+                tag: 'Earth Intelligence',
+                desc: "Studies of the Schumann Resonance rising. The planetary magnetic frequency is fluctuating rapidly, signaling a massive dimensional alignment for organic biological entities."
+            },
+            {
+                id: 4,
+                category: 'mythic',
+                title: "Mount Kailash Portal Anomalies",
+                symbol: "🏔️",
+                glow: 'text-glow-amber',
+                border: 'neon-border-amber',
+                tag: 'Mystic Places',
+                desc: "Ancient Buddhist and Hindu lore states that Mount Kailash is an axis mundi — a physical gateway linking dimensions where celestial beings descend to converse with mortal demigods."
+            },
+            {
+                id: 5,
+                category: 'aliens',
+                title: "Anunnaki Gold Mining Archives",
+                symbol: "🛸",
+                glow: 'text-glow-purple',
+                border: 'neon-border-purple',
+                tag: 'Extraterrestrial',
+                desc: "Unearthing the deep South African tunnels dated 150,000 years old. Does this point to the literal extraction of gold by off-world travelers to repair their planetary atmosphere?"
+            },
+            {
+                id: 6,
+                category: 'gaia',
+                title: "The Sedona Leyline Mergings",
+                symbol: "🌀",
+                glow: 'text-glow-emerald',
+                border: 'neon-border-emerald',
+                tag: 'Earth Ley lines',
+                desc: "The cross-intersection of key global ley lines in Arizona. True accounts detail visitors experiencing spatial distortions, high auric fields, and spontaneous telepathic awakenings."
+            }
+        ];
+
+        const playlist = [
+            {
+                id: 1,
+                title: "The Anunnaki Declassification: True Alien Origins",
+                desc: "Analyzing Sumerian clay tablets, modern satellite desert thermal images, and mysterious anomalies discovered in Antarctica. Who were the creator gods?",
+                thumbnail: "https://images.unsplash.com/photo-1541701494587-cb58502866ab?auto=format&fit=crop&q=80&w=640",
+                duration: "14:32"
+            },
+            {
+                id: 2,
+                title: "Mother Gaia Ley Lines: Map of the Earth Grid",
+                desc: "Decoding the structural earth nodes. From Stonehenge to Giza, find out why ancient sites lie on perfectly straight electromagnetic coordinates.",
+                thumbnail: "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&q=80&w=640",
+                duration: "19:10"
+            },
+            {
+                id: 3,
+                title: "Ascended Masters & Demigods of Ancient Lemuria",
+                desc: "A forgotten ocean continent pre-dating Atlantis. Highlighting mystical records of advanced beings capable of sound-wave architectural construction.",
+                thumbnail: "https://images.unsplash.com/photo-1506318137071-a8e063b4bec0?auto=format&fit=crop&q=80&w=640",
+                duration: "22:45"
+            },
+            {
+                id: 4,
+                title: "True UFO Sightings Near Volcanic Portals",
+                desc: "Compilation of unedited, authenticated thermal tracking visuals near Mount Popocatepetl and Mount Fuji. Exploring geothermal energetic portals.",
+                thumbnail: "https://images.unsplash.com/photo-1462331940025-496dfbfc7564?auto=format&fit=crop&q=80&w=640",
+                duration: "11:05"
+            }
+        ];
+
+        const defaultSightings = [
+            {
+                witness: "Solarian_Arch",
+                category: "Alien / UFO",
+                location: "Atacama Desert, Chile",
+                narrative: "Observed a bright orange metallic orb descending slowly above a salt flat. It stayed motionless for 30 seconds, generating high-frequency hums, then accelerated vertically instantly without noise.",
+                timestamp: "2 Hours Ago"
+            },
+            {
+                witness: "GaiasSon",
+                category: "Mother Gaia Encounter",
+                location: "Brocéliande Forest, France",
+                narrative: "While meditation near a giant oak, the air pressure shifted. Visible glowing emerald dust elements rose from the roots. Felt a deep, comforting feminine voice echoing inner peaceful messages. Truly Mother Gaia.",
+                timestamp: "1 Day Ago"
+            },
+            {
+                witness: "LoreWeaver_9",
+                category: "Primordial God",
+                location: "Mount Olympus, Greece",
+                narrative: "Witnessed lightning during clear, cloudless midday. Distinct golden geometric shield patterns illuminated in the ozone layers directly where high-altitude altimeter equipment began malfunctioning.",
+                timestamp: "3 Days Ago"
+            }
+        ];
+
+        // --- STREAMING_CHUNK:Initializing Interactive Cosmic Vortex Engine... ---
+        // Cosmic Swirling Vortex Background Canvas Logic
+        const canvas = document.getElementById('cosmicCanvas');
+        const ctx = canvas.getContext('2d');
+        let particles = [];
+        let particleColor = { r: 139, g: 92, b: 246 }; // Default Purple (Aliens)
+        let targetColor = { r: 139, g: 92, b: 246 };
+        let swirlSpeed = 0.005;
+
+        function resizeCanvas() {
+            canvas.width = window.innerWidth;
+            canvas.height = window.innerHeight;
+        }
+        window.addEventListener('resize', resizeCanvas);
+        resizeCanvas();
+
+        class CosmicParticle {
+            constructor() {
+                this.reset();
+            }
+            reset() {
+                this.x = Math.random() * canvas.width;
+                this.y = Math.random() * canvas.height;
+                this.distance = Math.random() * Math.min(canvas.width, canvas.height) * 0.7 + 20;
+                this.angle = Math.random() * Math.PI * 2;
+                this.size = Math.random() * 2 + 0.5;
+                this.speed = (Math.random() * 0.004 + 0.001) * (Math.random() > 0.5 ? 1 : -1);
+                this.opacity = Math.random() * 0.7 + 0.2;
+            }
+            update() {
+                this.angle += this.speed + swirlSpeed;
+                const centerX = canvas.width / 2;
+                const centerY = canvas.height / 2;
+                
+                // Spiral gravitational drag towards vortex center
+                this.distance -= 0.15;
+                if (this.distance < 10) {
+                    this.reset();
+                }
+
+                this.x = centerX + Math.cos(this.angle) * this.distance;
+                this.y = centerY + Math.sin(this.angle) * this.distance;
+            }
+            draw() {
+                ctx.beginPath();
+                ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2);
+                ctx.fillStyle = `rgba(${particleColor.r}, ${particleColor.g}, ${particleColor.b}, ${this.opacity})`;
+                ctx.shadowBlur = this.size * 2;
+                ctx.shadowColor = `rgb(${particleColor.r}, ${particleColor.g}, ${particleColor.b})`;
+                ctx.fill();
+            }
+        }
+
+        // Initialize particles
+        for (let i = 0; i < 220; i++) {
+            particles.push(new CosmicParticle());
+        }
+
+        // Animation Loop
+        function animateCosmicCanvas() {
+            ctx.fillStyle = 'rgba(3, 0, 8, 0.08)'; // Smooth trail path rendering
+            ctx.shadowBlur = 0;
+            ctx.fillRect(0, 0, canvas.width, canvas.height);
+
+            // Interpolate colors smoothly
+            particleColor.r += (targetColor.r - particleColor.r) * 0.05;
+            particleColor.g += (targetColor.g - particleColor.g) * 0.05;
+            particleColor.b += (targetColor.b - particleColor.b) * 0.05;
+
+            particles.forEach(p => {
+                p.update();
+                p.draw();
+            });
+
+            requestAnimationFrame(animateCosmicCanvas);
+        }
+        animateCosmicCanvas();
+
+        // Dynamic energy shifting based on category clicked
+        function shiftCosmicEnergy(category) {
+            switch (category) {
+                case 'aliens':
+                    targetColor = { r: 139, g: 92, b: 246 }; // Cosmic Violet
+                    swirlSpeed = 0.008;
+                    break;
+                case 'gods':
+                    targetColor = { r: 245, g: 158, b: 11 }; // Celestial Amber
+                    swirlSpeed = 0.006;
+                    break;
+                case 'gaia':
+                    targetColor = { r: 16, g: 185, b: 129 }; // Terrestrial Emerald
+                    swirlSpeed = 0.003;
+                    break;
+                case 'mythic':
+                    targetColor = { r: 236, g: 72, b: 153 }; // Deep Mythic Pink
+                    swirlSpeed = 0.005;
+                    break;
+                default:
+                    targetColor = { r: 110, g: 68, b: 220 }; // Mixed Void Space
+                    swirlSpeed = 0.005;
+            }
+        }
+
+        // --- STREAMING_CHUNK:Configuring Interactive Codex Filter UI... ---
+        // Render & Filter Codex function
+        function loadCodex(filter = 'all') {
+            const grid = document.getElementById('codexGrid');
+            grid.innerHTML = '';
+
+            const filtered = filter === 'all' ? codexData : codexData.filter(item => item.category === filter);
+
+            filtered.forEach(item => {
+                const card = document.createElement('div');
+                card.className = `glass-panel p-6 rounded-2xl ${item.border} transition duration-500 transform hover:-translate-y-2 hover:shadow-2xl relative overflow-hidden group`;
+                
+                card.innerHTML = `
+                    <div class="absolute top-0 right-0 p-4 text-3xl opacity-20 group-hover:opacity-40 transition-opacity duration-300">
+                        ${item.symbol}
+                    </div>
+                    <span class="text-[10px] uppercase font-bold tracking-widest text-purple-400 mb-3 block">${item.tag}</span>
+                    <h4 class="text-xl font-bold text-white mb-3 group-hover:text-amber-400 transition-colors duration-300 font-mythic ${item.glow}">
+                        ${item.title}
+                    </h4>
+                    <p class="text-gray-300 text-sm leading-relaxed mb-6">
+                        ${item.desc}
+                    </p>
+                    <div class="flex items-center gap-1 text-xs text-amber-300 font-semibold cursor-pointer hover:text-amber-400 transition">
+                        <span onclick="triggerDirectYoutubeSearch('${item.title}')">Study Archives in Deep Video</span>
+                        <i class="fa-solid fa-arrow-right text-[10px]"></i>
+                    </div>
+                `;
+                grid.appendChild(card);
+            });
+        }
+
+        function setCodexCategory(category) {
+            // Update Tab UI
+            document.querySelectorAll('.codex-tab').forEach(btn => {
+                btn.classList.remove('bg-purple-900/50', 'text-white', 'border-purple-500/50', 'active', 'shadow-md');
+                btn.classList.add('bg-gray-900/80', 'text-gray-400', 'border-gray-800');
+            });
+            const activeBtn = document.getElementById(`tab-${category}`);
+            if (activeBtn) {
+                activeBtn.classList.remove('bg-gray-900/80', 'text-gray-400', 'border-gray-800');
+                activeBtn.classList.add('bg-purple-900/50', 'text-white', 'border-purple-500/50', 'active', 'shadow-md');
+            }
+
+            // Shift canvas energetic background colors
+            shiftCosmicEnergy(category);
+            // Re-render
+            loadCodex(category);
+        }
+
+        function triggerDirectYoutubeSearch(topic) {
+            // Take user immediately to YouTube results regarding our specific channel topic
+            const query = encodeURIComponent(`Multiverse Singularity ${topic}`);
+            window.open(`https://www.youtube.com/results?search_query=${query}`, '_blank');
+        }
+
+        // --- STREAMING_CHUNK:Configuring Interactive YouTube Simulated Player... ---
+        // Interactive simulated player logic
+        let currentPlayingId = 1;
+        let isPlaying = false;
+        let playInterval;
+
+        function renderPlaylist() {
+            const container = document.getElementById('playlistContainer');
+            container.innerHTML = '';
+
+            playlist.forEach(item => {
+                const isCurrent = item.id === currentPlayingId;
+                const card = document.createElement('div');
+                card.onclick = () => selectVideo(item.id);
+                card.className = `flex gap-3 p-2.5 rounded-xl transition cursor-pointer hover:bg-purple-950/20 group ${isCurrent ? 'bg-purple-950/45 border border-purple-500/30' : 'border border-transparent'}`;
+                
+                card.innerHTML = `
+                    <div class="relative w-24 aspect-video rounded-lg overflow-hidden shrink-0">
+                        <img src="${item.thumbnail}" class="w-full h-full object-cover group-hover:scale-105 transition duration-300" alt="thumbnail">
+                        <span class="absolute bottom-1 right-1 bg-black/80 px-1 py-0.5 rounded-sm text-[9px] font-mono text-gray-300">${item.duration}</span>
+                    </div>
+                    <div class="flex flex-col justify-center">
+                        <h5 class="text-xs font-semibold text-white leading-snug line-clamp-2 group-hover:text-amber-400 transition">
+                            ${item.title}
+                        </h5>
+                        <span class="text-[9px] text-gray-400 mt-1 uppercase tracking-wider">Chapter ${item.id}</span>
+                    </div>
+                `;
+                container.appendChild(card);
+            });
+        }
+
+        function selectVideo(id) {
+            currentPlayingId = id;
+            const item = playlist.find(v => v.id === id);
+            
+            // Set Player Information
+            document.getElementById('playerTitle').textContent = item.title;
+            document.getElementById('playerDesc').textContent = item.desc;
+            document.getElementById('videoScreenBack').style.backgroundImage = `url('${item.thumbnail}')`;
+            
+            // Stop simulated clock
+            stopPlaybackSimulation();
+            
+            renderPlaylist();
+        }
+
+        function toggleSimulatedPlayback() {
+            if (isPlaying) {
+                stopPlaybackSimulation();
+            } else {
+                startPlaybackSimulation();
+            }
+        }
+
+        function startPlaybackSimulation() {
+            isPlaying = true;
+            document.getElementById('playIcon').classList.replace('fa-play', 'fa-pause');
+            document.getElementById('videoPlayOverlay').classList.add('opacity-0', 'pointer-events-none');
+            
+            // Simulating ticking duration timer
+            let [min, sec] = [0, 0];
+            const currentVideo = playlist.find(v => v.id === currentPlayingId);
+            const totalDuration = currentVideo.duration;
+
+            playInterval = setInterval(() => {
+                sec++;
+                if (sec >= 60) {
+                    min++;
+                    sec = 0;
+                }
+                const formattedMin = String(min).padStart(2, '0');
+                const formattedSec = String(sec).padStart(2, '0');
+                document.getElementById('videoDurationTimer').textContent = `${formattedMin}:${formattedSec} / ${totalDuration}`;
+                
+                if (`${formattedMin}:${formattedSec}` === totalDuration) {
+                    stopPlaybackSimulation();
+                }
+            }, 1000);
+        }
+
+        function stopPlaybackSimulation() {
+            isPlaying = false;
+            clearInterval(playInterval);
+            document.getElementById('playIcon').classList.replace('fa-pause', 'fa-play');
+            document.getElementById('videoPlayOverlay').classList.remove('opacity-0', 'pointer-events-none');
+            document.getElementById('videoDurationTimer').textContent = `00:00 / ${playlist.find(v => v.id === currentPlayingId).duration}`;
+        }
+
+        // --- STREAMING_CHUNK:Configuring Sightings Chronicles interactive submission logic... ---
+        // Sightings dynamic rendering and community feed mechanics
+        let activeSightings = [...defaultSightings];
+
+        function renderSightings() {
+            const feed = document.getElementById('sightingsFeed');
+            feed.innerHTML = '';
+
+            activeSightings.forEach(item => {
+                let badgeColor = "bg-purple-950/60 text-purple-300 border-purple-500/20";
+                if (item.category.includes("God")) badgeColor = "bg-amber-950/60 text-amber-300 border-amber-500/20";
+                if (item.category.includes("Gaia")) badgeColor = "bg-emerald-950/60 text-emerald-300 border-emerald-500/20";
+
+                const post = document.createElement('div');
+                post.className = "glass-panel p-5 rounded-2xl border border-purple-900/10 hover:border-purple-500/20 transition-all duration-300";
+                post.innerHTML = `
+                    <div class="flex justify-between items-center mb-3">
+                        <div class="flex items-center space-x-2">
+                            <div class="w-8 h-8 rounded-full bg-purple-900/20 flex items-center justify-center text-xs font-bold text-purple-300">
+                                ${item.witness[0].toUpperCase()}
+                            </div>
+                            <div>
+                                <h4 class="text-xs font-bold text-white leading-none">${item.witness}</h4>
+                                <span class="text-[9px] text-gray-500">${item.timestamp}</span>
+                            </div>
+                        </div>
+                        <span class="text-[9px] uppercase font-bold px-2.5 py-1 rounded-full border ${badgeColor}">
+                            ${item.category}
+                        </span>
+                    </div>
+                    <p class="text-xs text-gray-300 italic mb-3 leading-relaxed">
+                        "${item.narrative}"
+                    </p>
+                    <div class="flex items-center justify-between text-[10px] text-gray-500">
+                        <span>Witness Location: 📍 <strong class="text-gray-400">${item.location}</strong></span>
+                        <div class="flex space-x-3">
+                            <span class="hover:text-purple-400 cursor-pointer"><i class="fa-solid fa-upvote"></i> Analyze</span>
+                            <span class="hover:text-pink-400 cursor-pointer"><i class="fa-solid fa-satellite-dish"></i> Encrypt</span>
+                        </div>
+                    </div>
+                `;
+                feed.appendChild(post);
+            });
+        }
+
+        function handleFormSubmit(event) {
+            event.preventDefault();
+            const witness = document.getElementById('witnessName').value;
+            const category = document.getElementById('sightingCategory').value;
+            const location = document.getElementById('sightingLocation').value;
+            const narrative = document.getElementById('sightingNarrative').value;
+
+            // Prepend new sighting payload to active logs
+            activeSightings.unshift({
+                witness,
+                category,
+                location,
+                narrative,
+                timestamp: "Just Now"
+            });
+
+            // Re-render feed
+            renderSightings();
+
+            // Clear Form
+            document.getElementById('submissionForm').reset();
+
+            // Pop success modal
+            showCustomNotification("Encounter Broadcasted", "Your transmission was uploaded onto the Multiverse Singularity ledger.");
+        }
+
+        function handleJoinSingularity() {
+            const email = document.getElementById('emailInput').value;
+            if (email && email.includes('@')) {
+                showCustomNotification("Frequency Tuned", "Your spirit frequency is registered for the Mother Gaia planetary shift.");
+                document.getElementById('emailInput').value = '';
+            } else {
+                showCustomNotification("Signal Interrupted", "Please enter a valid planetary coordinate (Email Address).");
+            }
+        }
+
+        function showCustomNotification(title, message) {
+            const modal = document.getElementById('notificationModal');
+            document.getElementById('notifTitle').textContent = title;
+            document.getElementById('notifDesc').textContent = message;
+
+            // Trigger animation in
+            modal.classList.remove('translate-y-20', 'opacity-0');
+            modal.classList.add('translate-y-0', 'opacity-100');
+
+            setTimeout(() => {
+                // Out
+                modal.classList.add('translate-y-20', 'opacity-0');
+                modal.classList.remove('translate-y-0', 'opacity-100');
+            }, 5000);
+        }
+
+        // --- STREAMING_CHUNK: Configuring Interactive Owner Portal Controls ---
+        let isSidePanelMinimized = false;
+        function toggleSidePanel() {
+            const content = document.getElementById('sidePanelContent');
+            const icon = document.getElementById('sidePanelToggleIcon');
+            isSidePanelMinimized = !isSidePanelMinimized;
+            
+            if (isSidePanelMinimized) {
+                content.classList.add('hidden');
+                icon.classList.replace('fa-compress', 'fa-expand');
+            } else {
+                content.classList.remove('hidden');
+                icon.classList.replace('fa-expand', 'fa-compress');
+            }
+        }
+
+        function toggleMobileOwnerCard() {
+            const card = document.getElementById('mobileOwnerCard');
+            card.classList.toggle('hidden');
+        }
+
+        // --- STREAMING_CHUNK:Running final viewport initialization... ---
+        // Kickoff page state loading
+        window.addEventListener('DOMContentLoaded', () => {
+            loadCodex('all');
+            renderPlaylist();
+            renderSightings();
+            selectVideo(1); // Select first video as default
+        });
+
+    </script>
+</body>
+</html>
